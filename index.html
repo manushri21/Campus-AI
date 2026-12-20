@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CampusAI 2.0 - College Assistant</title>
+
+    <link rel="stylesheet"
+          href="/static/style.css">
+
+    <script defer
+        src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js">
+    </script>
+
+    <script defer
+        src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js">
+    </script>
+
+    <script defer src="/static/script.js"></script>
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <h2>🎓 CampusAI</h2>
+            <p>Intelligent College Assistant</p>
+            <span class="version">Version 2.0</span>
+        </div>
+
+        <button id="new-chat">
+            ＋ New Chat
+        </button>
+
+        <h3>Quick Assistance</h3>
+
+        <button onclick="quickAsk('Explain Generative AI')">
+            📚 Academics
+        </button>
+
+        <button onclick="quickAsk('Create an exam preparation plan')">
+            📝 Examinations
+        </button>
+
+        <button onclick="quickAsk('How to prepare for placements?')">
+            💼 Placements
+        </button>
+
+        <button onclick="quickAsk('Describe Chennai Institute of Technology')">
+            🏫 Campus Information
+        </button>
+
+        <button onclick="quickAsk('Explain Python programming with examples')">
+            💻 Programming
+        </button>
+
+        <button onclick="quickAsk('Create a three-day study plan')">
+            📅 Study Planner
+        </button>
+
+        <button id="theme-button">
+            🌙 Toggle Dark Mode
+        </button>
+
+        <footer>
+            Chennai Institute of Technology
+            <br><br>
+            Powered by Ollama & Qwen
+        </footer>
+
+    </aside>
+
+    <main class="main">
+
+        <header>
+            <div>
+                <h2>CampusAI Assistant</h2>
+                <small>Local Generative AI</small>
+            </div>
+
+            <span id="status">● Ready</span>
+        </header>
+
+        <div id="chat-box" aria-live="polite">
+
+            <div class="welcome">
+                <h1>🎓 Welcome to CampusAI</h1>
+
+                <p>
+                    Your intelligent academic and
+                    campus companion.
+                </p>
+            </div>
+
+            <div class="message bot">
+                Hello! How can I help you today?
+            </div>
+
+        </div>
+
+        <form id="chat-form" class="input-area">
+
+            <input type="text"
+                   id="user-input"
+                   placeholder="Ask CampusAI anything..."
+                   maxlength="4000"
+                   autocomplete="off"
+                   required>
+
+            <button type="submit" id="send-button">
+                Send ➤
+            </button>
+
+            <button type="button"
+                    id="stop-button"
+                    hidden>
+                ■ Stop
+            </button>
+
+        </form>
+
+        <p class="note">
+            Developed by Manushri A |
+            CampusAI 2.0 | Generative AI Project
+        </p>
+
+        <p class="note">
+            Student project. Verify important college information.
+        </p>
+
+    </main>
+
+</body>
+</html>
